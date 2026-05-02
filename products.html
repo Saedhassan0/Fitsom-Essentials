@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products — Fitsom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <img src="Fitsom Images/Logo/Logo.jpeg" class="logo" alt="Fitsom Logo">
+    <span class="brand-name">FITSOM</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html" class="active">All Products</a></li>
+    <li><a href="products.html?filter=collagen">Collagen</a></li>
+    <li><a href="products.html?filter=sports">Sports</a></li>
+    <li><a href="products.html?filter=vitamins">Vitamins</a></li>
+    <li><a href="products.html?filter=minerals">Minerals</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="products.html">All Products</a>
+  <a href="products.html?filter=collagen">Collagen</a>
+  <a href="products.html?filter=sports">Sports Supplements</a>
+  <a href="products.html?filter=vitamins">Vitamins</a>
+  <a href="products.html?filter=minerals">Minerals</a>
+  <a href="products.html?filter=creatine">Creatine</a>
+  <a href="products.html?filter=Magnesium">Magnesium</a>
+  <a href="products.html?filter=arginine">L-Arginine</a>
+</div>
+
+<!-- ============================================================
+     PAGE HEADER
+     ============================================================ -->
+<div class="page-header">
+  <h1>All Products</h1>
+  <p>Browse our full catalog of premium supplements</p>
+</div>
+
+<!-- ============================================================
+     FILTER BAR
+     ============================================================ -->
+<div class="filters-bar">
+  <button class="filter-btn" data-filter="all"       onclick="filter('all')">All</button>
+  <button class="filter-btn" data-filter="collagen"  onclick="filter('collagen')">Collagen</button>
+  <button class="filter-btn" data-filter="sports"    onclick="filter('sports')">Sports</button>
+  <button class="filter-btn" data-filter="minerals"  onclick="filter('minerals')">Minerals</button>
+  <button class="filter-btn" data-filter="vitamins"  onclick="filter('vitamins')">Vitamins</button>
+  <button class="filter-btn" data-filter="creatine"  onclick="filter('creatine')">Creatine</button>
+  <button class="filter-btn" data-filter="Magnesium" onclick="filter('Magnesium')">Magnesium</button>
+  <button class="filter-btn" data-filter="arginine"  onclick="filter('arginine')">L-Arginine</button>
+</div>
+
+<!-- ============================================================
+     PRODUCTS GRID
+     ============================================================ -->
+<div class="products-section">
+<div class="product-container">
+
+  <!-- ===== COLLAGEN ===== -->
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/HYDROLYZED COLLAGEN.jpeg" alt="Hydrolyzed Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Hydrolyzed Collagen</h3>
+      <button class="btn-order" onclick="order('Hydrolyzed Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/EARTH'S CREATION.jpeg" alt="Earth's Creation Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Earth's Creation Collagen</h3>
+      <button class="btn-order" onclick="order('Earth\'s Creation Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="FItsom Images/COLLAGEN/NATURESPLUS CALLOGEN.jpeg" alt="Naturesplus Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Naturesplus Collagen</h3>
+      <button class="btn-order" onclick="order('Naturesplus Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/GRASSFED COLLAGEN.jpeg" alt="Grassfed Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Grassfed Collagen</h3>
+      <button class="btn-order" onclick="order('Grassfed Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/SUPER COLLAGEN.jpeg" alt="Super Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Super Collagen</h3>
+      <button class="btn-order" onclick="order('Super Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/YOUTHEORY COLLAGEN.jpeg" alt="Youtheory Collagen">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Youtheory Collagen</h3>
+      <button class="btn-order" onclick="order('Youtheory Collagen')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/YOUTHEORY COLLAGEN2.jpeg" alt="Youtheory Collagen 2">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Youtheory Collagen (Type 2)</h3>
+      <button class="btn-order" onclick="order('Youtheory Collagen Type 2')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card collagen">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/COLLAGEN/YOUTHEORY COLLAGEN3.jpeg" alt="Youtheory Collagen 3">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Collagen</span>
+      <h3>Youtheory Collagen (Type 3)</h3>
+      <button class="btn-order" onclick="order('Youtheory Collagen Type 3')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== SPORTS SUPPLEMENTS ===== -->
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/C4 PRE WORKOUT.jpeg" alt="C4 Pre Workout">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>C4 Pre Workout</h3>
+      <button class="btn-order" onclick="order('C4 Pre Workout')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/ISOO100 2.3KG.jpeg" alt="ISO100 2.3KG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>ISO100 2.3KG</h3>
+      <button class="btn-order" onclick="order('ISO100 2.3KG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/DIET FUEL 2.3KG.jpeg" alt="Diet Fuel 2.3KG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>Diet Fuel 2.3KG</h3>
+      <button class="btn-order" onclick="order('Diet Fuel 2.3KG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/BCAA.jpeg" alt="BCAA">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>BCAA</h3>
+      <button class="btn-order" onclick="order('BCAA')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/HYPERBOLIC.jpeg" alt="Hyperbolic">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>Hyperbolic</h3>
+      <button class="btn-order" onclick="order('Hyperbolic')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/MASS TEXH 9KG.jpeg" alt="Mass Tech 9KG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>Mass Tech 9KG</h3>
+      <button class="btn-order" onclick="order('Mass Tech 9KG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/WHEY PROTEIN 1KGjpeg.jpeg" alt="Whey Protein 1KG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>Whey Protein 1KG</h3>
+      <button class="btn-order" onclick="order('Whey Protein 1KG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/sport suplements/PRE WORKOUT.jpeg" alt="Pre Workout">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Sports</span>
+      <h3>Pre Workout</h3>
+      <button class="btn-order" onclick="order('Pre Workout')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== MINERALS ===== -->
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/ZINC 50MG.jpeg" alt="Zinc 50MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Zinc 50MG</h3>
+      <button class="btn-order" onclick="order('Zinc 50MG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/SELENIUM 100MCG.jpeg" alt="Selenium 100MCG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Selenium 100MCG</h3>
+      <button class="btn-order" onclick="order('Selenium 100MCG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/POTASSIUM GLUCONATE 595MG.jpeg" alt="Potassium Gluconate 595MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Potassium Gluconate 595MG</h3>
+      <button class="btn-order" onclick="order('Potassium Gluconate 595MG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/IRON 65MG.jpeg" alt="Iron 65MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Iron 65MG</h3>
+      <button class="btn-order" onclick="order('Iron 65MG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/IRON 27MG.jpeg" alt="Iron 27MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Iron 27MG</h3>
+      <button class="btn-order" onclick="order('Iron 27MG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/CALCIUM MAGNESIUM ZINC VITAMIN D3.jpeg" alt="Calcium Magnesium Zinc Vitamin D3">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Calcium Magnesium Zinc Vitamin D3</h3>
+      <button class="btn-order" onclick="order('Calcium Magnesium Zinc Vitamin D3')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/CALCIUM MAGNESIUM ZINC + D3.jpeg" alt="Calcium Magnesium Zinc + D3">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Calcium Magnesium Zinc + D3</h3>
+      <button class="btn-order" onclick="order('Calcium Magnesium Zinc + D3')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card minerals">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Minerals/CALCIUM CITRATE.jpeg" alt="Calcium Citrate">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Minerals</span>
+      <h3>Calcium Citrate</h3>
+      <button class="btn-order" onclick="order('Calcium Citrate')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== VITAMINS ===== -->
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B3(NIACIN)2.jpeg" alt="Vitamin B3 Niacin 2">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B3 (Niacin) — Alt</h3>
+      <button class="btn-order" onclick="order('Vitamin B3 Niacin Alt')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B3 (NIACIN).jpeg" alt="Vitamin B3 Niacin">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B3 (Niacin)</h3>
+      <button class="btn-order" onclick="order('Vitamin B3 Niacin')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VIATAMI E.jpeg" alt="Vitamin E">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin E</h3>
+      <button class="btn-order" onclick="order('Vitamin E')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMI K-2 MK-7.jpeg" alt="Vitamin K-2 MK-7">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin K-2 MK-7</h3>
+      <button class="btn-order" onclick="order('Vitamin K-2 MK-7')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN A.jpeg" alt="Vitamin A">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin A</h3>
+      <button class="btn-order" onclick="order('Vitamin A')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B-1.jpeg" alt="Vitamin B-1">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B-1</h3>
+      <button class="btn-order" onclick="order('Vitamin B-1')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B-2.jpeg" alt="Vitamin B-2">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B-2</h3>
+      <button class="btn-order" onclick="order('Vitamin B-2')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B-6.jpeg" alt="Vitamin B-6">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B-6</h3>
+      <button class="btn-order" onclick="order('Vitamin B-6')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B-12.jpeg" alt="Vitamin B-12">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B-12</h3>
+      <button class="btn-order" onclick="order('Vitamin B-12')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN C.jpeg" alt="Vitamin C">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin C</h3>
+      <button class="btn-order" onclick="order('Vitamin C')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN D3 + K2.jpeg" alt="Vitamin D3 + K2">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin D3 + K2</h3>
+      <button class="btn-order" onclick="order('Vitamin D3 + K2')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN D3 1000IU.jpeg" alt="Vitamin D3 1000IU">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin D3 1000IU</h3>
+      <button class="btn-order" onclick="order('Vitamin D3 1000IU')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN D3 2000 IU.jpeg" alt="Vitamin D3 2000IU">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin D3 2000IU</h3>
+      <button class="btn-order" onclick="order('Vitamin D3 2000IU')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN D3 K2.jpeg" alt="Vitamin D3 K2">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin D3 K2</h3>
+      <button class="btn-order" onclick="order('Vitamin D3 K2')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN B COMLES.jpeg" alt="Vitamin B Complex">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin B Complex</h3>
+      <button class="btn-order" onclick="order('Vitamin B Complex')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card vitamins">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Vitamins/VITAMIN K.jpeg" alt="Vitamin K">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Vitamins</span>
+      <h3>Vitamin K</h3>
+      <button class="btn-order" onclick="order('Vitamin K')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== CREATINE ===== -->
+  <div class="card creatine">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Creatines/CREATINE 300G.jpeg" alt="Creatine 300G">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Creatine</span>
+      <h3>Creatine 300G</h3>
+      <button class="btn-order" onclick="order('Creatine 300G')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card creatine">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Creatines/CREATINE MONOHYDRATION.jpeg" alt="Creatine Monohydrate">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Creatine</span>
+      <h3>Creatine Monohydrate</h3>
+      <button class="btn-order" onclick="order('Creatine Monohydrate')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card creatine">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/Creatines/MICRONIZED CREATINE.jpeg" alt="Micronized Creatine">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Creatine</span>
+      <h3>Micronized Creatine</h3>
+      <button class="btn-order" onclick="order('Micronized Creatine')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== MAGNESIUM ===== -->
+  <div class="card Magnesium">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/MAGNESIUM/MAGNESIUM.jpeg" alt="Magnesium">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Magnesium</span>
+      <h3>Magnesium</h3>
+      <button class="btn-order" onclick="order('Magnesium')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card Magnesium">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/MAGNESIUM/MAGNESIUM CLYCINATE.jpeg" alt="Magnesium Glycinate">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Magnesium</span>
+      <h3>Magnesium Glycinate</h3>
+      <button class="btn-order" onclick="order('Magnesium Glycinate')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card Magnesium">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/MAGNESIUM/MAGNESIUM GLYCINATE + BIOPERINE.jpeg" alt="Magnesium Glycinate + Bioperine">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Magnesium</span>
+      <h3>Magnesium Glycinate + Bioperine</h3>
+      <button class="btn-order" onclick="order('Magnesium Glycinate + Bioperine')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card Magnesium">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/MAGNESIUM/MAGNESIUM GLYCINATEjpeg.jpeg" alt="Magnesium Glycinate">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">Magnesium</span>
+      <h3>Magnesium Glycinate</h3>
+      <button class="btn-order" onclick="order('Magnesium Glycinate')">Order Now</button>
+    </div>
+  </div>
+
+  <!-- ===== L-ARGININE ===== -->
+  <div class="card arginine">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/L-ARGININE/L-ARGININE 500MG.jpeg" alt="L-Arginine 500MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">L-Arginine</span>
+      <h3>L-Arginine 500MG</h3>
+      <button class="btn-order" onclick="order('L-Arginine 500MG')">Order Now</button>
+    </div>
+  </div>
+
+  <div class="card arginine">
+    <div class="card-image-wrap">
+      <img src="Fitsom Images/L-ARGININE/L-ARGININE 1000MG.jpeg" alt="L-Arginine 1000MG">
+    </div>
+    <div class="card-body">
+      <span class="card-category-badge">L-Arginine</span>
+      <h3>L-Arginine 1000MG</h3>
+      <button class="btn-order" onclick="order('L-Arginine 1000MG')">Order Now</button>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo-wrap">
+        <img src="Fitsom Images/Logo/Logo.jpeg" class="footer-logo-img" alt="Fitsom Logo">
+        <span class="footer-brand-name">FITSOM</span>
+      </div>
+      <p>Premium nutrition supplements for performance, recovery, and everyday wellness. Authentic products, fast delivery.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="products.html?filter=collagen">Collagen</a></li>
+        <li><a href="products.html?filter=sports">Sports Supplements</a></li>
+        <li><a href="products.html?filter=vitamins">Vitamins</a></li>
+        <li><a href="products.html?filter=minerals">Minerals</a></li>
+        <li><a href="products.html?filter=creatine">Creatine</a></li>
+        <li><a href="products.html?filter=Magnesium">Magnesium</a></li>
+        <li><a href="products.html?filter=arginine">L-Arginine</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/2520638620172" target="_blank">WhatsApp Us</a></li>
+        <li><a href="mailto:Fitsomessentials@gmail.com">Fitsomessentials@gmail.com</a></li>
+        <li><a href="https://maps.app.goo.gl/E6X2N8dZbuEgq5mL9" target="_blank">Find Us on Maps</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Fitsom. All rights reserved.</p>
+    <p>Premium Supplements Store</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+<!-- Apply URL filter param on page load -->
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get("filter");
+    if (cat) {
+      filter(cat);
+    } else {
+      const allBtn = document.querySelector(".filter-btn[data-filter='all']");
+      if (allBtn) allBtn.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>
